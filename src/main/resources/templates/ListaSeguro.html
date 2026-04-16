@@ -26,16 +26,16 @@
             </tr>
             </thead>
             <tbody>
-            <tr th:each="seguro, info : ${listaSeguros}">
-                <td th:text="${seguro.idseguro}"></td>
+            <tr th:each="seguro, info : ${seguroList}">
+                <td th:text="${seguro.id}"></td>
                 <td th:text="${seguro.empresaAseguradora}"></td>
                 <td th:text="${seguro.coberturaMaxima}"></td>
                 <td th:text="${seguro.tarifa}"></td>
                 <td><a class="btn btn-primary"
-                       th:href="@{'/seguro/edit?id=' + ${seguro.idseguro}}">Editar</a>
+                       th:href="@{'/seguro/edit?id=' + ${seguro.id}}">Editar</a>
                 </td>
                 <td><a class="btn btn-danger"
-                       th:href="@{'/seguro/delete?id=' + ${seguro.idseguro}}">Borrar</a>
+                       th:href="@{'/seguro/delete?id=' + ${seguro.id}}">Borrar</a>
                 </td>
             </tr>
             </tbody>
